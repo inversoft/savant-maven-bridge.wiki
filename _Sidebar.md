@@ -1,5 +1,5 @@
 ### Main Docs
 
 * [[Home]]
-* [JavaDoc](https://inversoft.github.io/savant-maven-bridge/index.html)
+* [JavaDoc](http://www.inversoft.org/savant-maven-bridge/)
 * [Main Savant Build Docs](https://github.com/inversoft/savant-core/wiki)
